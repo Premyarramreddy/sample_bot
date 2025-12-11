@@ -1,0 +1,12 @@
+flask
+flask-cors
+python-dotenv
+psycopg2-binary
+langchain
+langchain-huggingface
+langchain-core
+langchain-community
+chromadb
+fastapi
+psycopg2
+tf-keras
